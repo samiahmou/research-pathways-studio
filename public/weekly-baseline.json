@@ -1,0 +1,1942 @@
+{
+  "version": 1,
+  "checked": "2026-12-01T20:56:19.620Z",
+  "queries": [
+    {
+      "topic": "wildfire",
+      "submitted": "wildfire",
+      "total": 20
+    },
+    {
+      "topic": "wildfire smoke",
+      "submitted": "\"wildfire smoke\"",
+      "total": 2
+    },
+    {
+      "topic": "hydrology",
+      "submitted": "hydrology",
+      "total": 5
+    },
+    {
+      "topic": "geosciences",
+      "submitted": "geosciences",
+      "total": 16
+    },
+    {
+      "topic": "climate",
+      "submitted": "climate",
+      "total": 40
+    },
+    {
+      "topic": "cryosphere",
+      "submitted": "cryosphere",
+      "total": 2
+    },
+    {
+      "topic": "oceanography",
+      "submitted": "oceanography",
+      "total": 7
+    },
+    {
+      "topic": "sea ice",
+      "submitted": "\"sea ice\"",
+      "total": 1
+    },
+    {
+      "topic": "ICESat-2",
+      "submitted": "\"ICESat-2\"",
+      "total": 0
+    },
+    {
+      "topic": "air quality",
+      "submitted": "\"air quality\"",
+      "total": 12
+    },
+    {
+      "topic": "PM2.5",
+      "submitted": "\"PM2.5\"",
+      "total": 2
+    },
+    {
+      "topic": "permafrost",
+      "submitted": "permafrost",
+      "total": 1
+    },
+    {
+      "topic": "groundwater",
+      "submitted": "groundwater",
+      "total": 16
+    },
+    {
+      "topic": "coastal flooding",
+      "submitted": "\"coastal flooding\"",
+      "total": 2
+    },
+    {
+      "topic": "ocean acidification",
+      "submitted": "\"ocean acidification\"",
+      "total": 0
+    },
+    {
+      "topic": "soil moisture",
+      "submitted": "\"soil moisture\"",
+      "total": 1
+    },
+    {
+      "topic": "environmental justice",
+      "submitted": "\"environmental justice\"",
+      "total": 9
+    },
+    {
+      "topic": "remote sensing",
+      "submitted": "\"remote sensing\"",
+      "total": 17
+    },
+    {
+      "topic": "urban heat",
+      "submitted": "\"urban heat\"",
+      "total": 2
+    },
+    {
+      "topic": "lidar",
+      "submitted": "lidar",
+      "total": 7
+    },
+    {
+      "topic": "aerosols",
+      "submitted": "aerosols",
+      "total": 8
+    },
+    {
+      "topic": "precipitation",
+      "submitted": "precipitation",
+      "total": 8
+    }
+  ],
+  "sponsors": [
+    {
+      "title": "Geosciences Core Research",
+      "sponsor": "National Science Foundation",
+      "sector": "public",
+      "url": "https://www.nsf.gov/funding/opportunities/geo-core-geosciences-core-research-atmospheric-geospace-earth-ocean/nsf26-516/solicitation",
+      "due": "Rolling",
+      "check": "Guidance needs review",
+      "descriptionReviewed": "2026-12-01"
+    },
+    {
+      "title": "Earth on AWS research credits",
+      "sponsor": "Amazon Web Services",
+      "sector": "private",
+      "url": "https://aws.amazon.com/earth/research-credits/",
+      "due": "Rolling",
+      "check": "Source response unavailable",
+      "descriptionReviewed": "2026-12-01"
+    },
+    {
+      "title": "Field research pre-proposals",
+      "sponsor": "Earthwatch",
+      "sector": "nonprofit",
+      "url": "https://earthwatch.org/research/apply-for-research-funding",
+      "due": "Rolling intake for 2028",
+      "check": "Program wording found · confirm eligibility",
+      "descriptionReviewed": "2026-12-01"
+    },
+    {
+      "title": "Science Events",
+      "sponsor": "Heising-Simons Foundation",
+      "sector": "philanthropy",
+      "url": "https://www.hsfoundation.org/guidelines-and-application/",
+      "due": "May 3 to July 1, 2027",
+      "check": "Program wording found · confirm eligibility",
+      "descriptionReviewed": "2026-12-01"
+    },
+    {
+      "title": "Energy and Environment",
+      "sponsor": "Alfred P. Sloan Foundation",
+      "sector": "philanthropy",
+      "url": "https://sloan.org/programs/research/energy-and-environment",
+      "due": "Check current program guidance",
+      "check": "Program wording found · confirm eligibility",
+      "descriptionReviewed": "2026-12-01"
+    },
+    {
+      "title": "ROSES-2025 A.18 Geosphere",
+      "sponsor": "NASA",
+      "sector": "public",
+      "url": "https://nspires.nasaprs.com/external/solicitations/summary.do?solNum=NNH25ZDA001N-GEO",
+      "due": "January 15, 2027 only with timely NOI",
+      "check": "Program wording found · confirm eligibility",
+      "descriptionReviewed": "2026-12-01"
+    }
+  ],
+  "records": [
+    {
+      "id": "337035",
+      "title": "2022 Alumni Engagement Innovation Fund-Italy",
+      "sponsor": "U.S. Mission to Italy",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "04",
+      "url": "https://www.grants.gov/search-results-detail/337035",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "363936",
+      "title": "2026 Diesel Emissions Reduction Act (DERA) National Program",
+      "sponsor": "Environmental Protection Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-22",
+      "terms": "EPA-OAR-OTAQ-26-01",
+      "url": "https://www.grants.gov/search-results-detail/363936",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "air quality",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "361104",
+      "title": "Accelerating Discovery through Partnered Research with All of Us to Analyze Participant Biospecimens (X01 Clinical Trial Not Allowed)",
+      "sponsor": "National Institutes of Health",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-03-01",
+      "terms": "PAR-27-069",
+      "url": "https://www.grants.gov/search-results-detail/361104",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "precipitation"
+      ]
+    },
+    {
+      "id": "363815",
+      "title": "Accelerating Scale-up and Pre-piloting of Emerging Chemical Technologies (ASPECT)",
+      "sponsor": "Golden Field Office",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-01",
+      "terms": "DE-FOA-0003647",
+      "url": "https://www.grants.gov/search-results-detail/363815",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "364291",
+      "title": "Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures",
+      "sponsor": "Environmental Protection Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-20",
+      "terms": "EPA-OA-OASES-26-10",
+      "url": "https://www.grants.gov/search-results-detail/364291",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "wildfire smoke",
+        "air quality",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "358100",
+      "title": "Advanced Nuclear Energy Licensing Cost-Share Grant Program",
+      "sponsor": "Idaho Field Office",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-31",
+      "terms": "DE-FOA-0003339",
+      "url": "https://www.grants.gov/search-results-detail/358100",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate",
+        "groundwater",
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "363958",
+      "title": "Advancing coastal flood protection through public-private partnerships, innovative insurance products, and improved sediment management.",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-12",
+      "terms": "NOAA-NOS-NCCOS-2026-32934",
+      "url": "https://www.grants.gov/search-results-detail/363958",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "sea ice",
+        "coastal flooding"
+      ]
+    },
+    {
+      "id": "360205",
+      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
+      "sponsor": "National Institute of Food and Agriculture",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-31",
+      "terms": "USDA-NIFA-AFRI-011134",
+      "url": "https://www.grants.gov/search-results-detail/360205",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "air quality",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "333638",
+      "title": "Alumni Engagement Innovation Fund (AEIF) 2021",
+      "sponsor": "U.S. Mission to the Dominican Republic",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "S-DR860-21-NOFO-005",
+      "url": "https://www.grants.gov/search-results-detail/333638",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "337410",
+      "title": "APS 2022 PDS Italy",
+      "sponsor": "U.S. Mission to Italy",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "4",
+      "url": "https://www.grants.gov/search-results-detail/337410",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "349724",
+      "title": "Arctic Research Opportunities",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-15",
+      "terms": "23-572",
+      "url": "https://www.grants.gov/search-results-detail/349724",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "343875",
+      "title": "Atmospheric and Geospace Sciences Postdoctoral Research Fellowships (AGS-PRF)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "22-639",
+      "url": "https://www.grants.gov/search-results-detail/343875",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "351404",
+      "title": "Boosting Innovative GEOINT - Science &amp; Technology Broad Agency Announcement (BIG-ST BAA)",
+      "sponsor": "National Geospatial-Intelligence Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-14",
+      "terms": "HM047623BAA0001",
+      "url": "https://www.grants.gov/search-results-detail/351404",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "hydrology",
+        "geosciences",
+        "climate",
+        "remote sensing",
+        "lidar"
+      ]
+    },
+    {
+      "id": "103313",
+      "title": "Climate Program Office for FY 2012",
+      "sponsor": "Department of Commerce",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "NOAA-OAR-CPO-2012-2003041",
+      "url": "https://www.grants.gov/search-results-detail/103313",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate",
+        "cryosphere",
+        "aerosols"
+      ]
+    },
+    {
+      "id": "364160",
+      "title": "Climate Program Office FY 2027 - Super Intelligence/Machine Learning Innovation to Advance NOAA's Earth System Science and Support Hazard Resilience",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-09",
+      "terms": "NOAA-OAR-CPO-2027-33392",
+      "url": "https://www.grants.gov/search-results-detail/364160",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "climate",
+        "air quality",
+        "soil moisture",
+        "remote sensing",
+        "urban heat",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "364326",
+      "title": "Collaborations in Artificial Intelligence and Geosciences (CAIG)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "25-530",
+      "url": "https://www.grants.gov/search-results-detail/364326",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "361480",
+      "title": "Collections Stewardship",
+      "sponsor": "National Endowment for the Humanities",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-15",
+      "terms": "20260511-PCS",
+      "url": "https://www.grants.gov/search-results-detail/361480",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "360258",
+      "title": "Continuing Human Enabling Enhancing Restoring and Sustaining",
+      "sponsor": "Air Force -- Research Lab",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "FA238424S2233",
+      "url": "https://www.grants.gov/search-results-detail/360258",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "air quality"
+      ]
+    },
+    {
+      "id": "364235",
+      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-07",
+      "terms": "G27AS00057",
+      "url": "https://www.grants.gov/search-results-detail/364235",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "hydrology",
+        "climate"
+      ]
+    },
+    {
+      "id": "364288",
+      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-18",
+      "terms": "G27AS00063",
+      "url": "https://www.grants.gov/search-results-detail/364288",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "364238",
+      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-07",
+      "terms": "G27AS00060",
+      "url": "https://www.grants.gov/search-results-detail/364238",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "364228",
+      "title": "Cooperative Agreement for affiliated Partner with Great Basin Cooperative Ecosystem Studies Unit",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-07",
+      "terms": "G27AS00054",
+      "url": "https://www.grants.gov/search-results-detail/364228",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "hydrology",
+        "remote sensing",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "356659",
+      "title": "Cultural Anthropology Program Senior Research Awards (CA-SR)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-15",
+      "terms": "25-502",
+      "url": "https://www.grants.gov/search-results-detail/356659",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "344592",
+      "title": "DEVCOM ARMY RESEARCH LABORATORY BROAD AGENCY ANNOUNCEMENT FOR FOUNDATIONAL RESEARCH",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-11-20",
+      "terms": "W911NF-23-S-0001",
+      "url": "https://www.grants.gov/search-results-detail/344592",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "climate",
+        "permafrost",
+        "remote sensing",
+        "lidar",
+        "aerosols",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "349858",
+      "title": "DRAFT Community Noise Mitigation Program",
+      "sponsor": "Office of Local Defense Community Cooperation",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "OLDCC-23-F-0003",
+      "url": "https://www.grants.gov/search-results-detail/349858",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "359225",
+      "title": "EDA FY25 Disaster Supplemental",
+      "sponsor": "Economic Development Administration",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "EDA-DISASTER-2025",
+      "url": "https://www.grants.gov/search-results-detail/359225",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "air quality",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "363786",
+      "title": "Egypt Annual Program Statement",
+      "sponsor": "Bureau of Near Eastern Affairs",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "DFOP0018819",
+      "url": "https://www.grants.gov/search-results-detail/363786",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate",
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "364195",
+      "title": "Endowments for Advancing the Humanities",
+      "sponsor": "National Endowment for the Humanities",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-13",
+      "terms": "20270113-CHE",
+      "url": "https://www.grants.gov/search-results-detail/364195",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "361080",
+      "title": "ERDC Broad Agency Announcement",
+      "sponsor": "Engineer Research and Development Center",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-01",
+      "terms": "W912HZ26S0001",
+      "url": "https://www.grants.gov/search-results-detail/361080",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "oceanography",
+        "remote sensing",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "363899",
+      "title": "Fiscal Year (FY) 2027 Department of War (DoW) Multidisciplinary Research Program of the University Research Initiative (MURI)",
+      "sponsor": "Air Force Office of Scientific Research",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-04-09",
+      "terms": "NOFOAFRLAFOSR20260002",
+      "url": "https://www.grants.gov/search-results-detail/363899",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "363905",
+      "title": "Fiscal Year (FY) 2027 Department of War (DoW) Multidisciplinary Research Program of the University Research Initiative (MURI)",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-04-09",
+      "terms": "W911NF26S1000",
+      "url": "https://www.grants.gov/search-results-detail/363905",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "363906",
+      "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
+      "sponsor": "Office of Naval Research",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-04-09",
+      "terms": "N0001426SF002",
+      "url": "https://www.grants.gov/search-results-detail/363906",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "364124",
+      "title": "Fiscal Year 2026 Flood Mitigation Assistance",
+      "sponsor": "Department of Homeland Security - FEMA",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-26",
+      "terms": "DHS-26-MT-029-000-98",
+      "url": "https://www.grants.gov/search-results-detail/364124",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "363151",
+      "title": "Fiscal Year 2026 Flood Mitigation Assistance Swift Current",
+      "sponsor": "Department of Homeland Security - FEMA",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-01-31",
+      "terms": "DHS-26-MT-144-000-99",
+      "url": "https://www.grants.gov/search-results-detail/363151",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "364301",
+      "title": "Food for Peace International Food Relief Partnership Shelf-Stable Food Commodity Production, Packaging, and Stockpiling",
+      "sponsor": "Foreign Agricultural Service",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-07",
+      "terms": "USDA-FAS-10627-0700-25-26-P",
+      "url": "https://www.grants.gov/search-results-detail/364301",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "356612",
+      "title": "Fundamental Research to Counter Weapons of Mass Destruction",
+      "sponsor": "Defense Threat Reduction Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2034-09-30",
+      "terms": "HDTRA1-25-S-0001",
+      "url": "https://www.grants.gov/search-results-detail/356612",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "aerosols"
+      ]
+    },
+    {
+      "id": "347414",
+      "title": "FY 2023 Disaster Supplemental",
+      "sponsor": "Economic Development Administration",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "EDA-DISASTER-2023",
+      "url": "https://www.grants.gov/search-results-detail/347414",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "climate",
+        "air quality",
+        "groundwater",
+        "coastal flooding",
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "364130",
+      "title": "FY 2027 - 2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2029-09-30",
+      "terms": "NOAA-OAR-BAA-2027-33939",
+      "url": "https://www.grants.gov/search-results-detail/364130",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364206",
+      "title": "FY 2027 Build to Scale Notice of Funding Opportunity",
+      "sponsor": "Economic Development Administration",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-26",
+      "terms": "EDA-B2S-2027",
+      "url": "https://www.grants.gov/search-results-detail/364206",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "air quality",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "363993",
+      "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+      "sponsor": "Office of Science",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-09-30",
+      "terms": "DE-FOA-0003665",
+      "url": "https://www.grants.gov/search-results-detail/363993",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "oceanography"
+      ]
+    },
+    {
+      "id": "364171",
+      "title": "FY 2027 Crash Causal Factors Program",
+      "sponsor": "DOT-Federal Motor Carrier Safety Administration",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-28",
+      "terms": "FM-CCFP-27-001",
+      "url": "https://www.grants.gov/search-results-detail/364171",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "lidar"
+      ]
+    },
+    {
+      "id": "364069",
+      "title": "FY 2027-2028 NESDIS Broad Agency Announcement (BAA)",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-09-30",
+      "terms": "NOAA-NESDIS-NESDISPO-2027-33921",
+      "url": "https://www.grants.gov/search-results-detail/364069",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364202",
+      "title": "FY27 Guidelines for Brownfield Cleanup Grants",
+      "sponsor": "Environmental Protection Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-21",
+      "terms": "EPA-OLEM-OBLR-26-06",
+      "url": "https://www.grants.gov/search-results-detail/364202",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "363684",
+      "title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "NSF accepts proposals at any time",
+      "due": "Rolling",
+      "terms": "26-516",
+      "url": "https://www.grants.gov/search-results-detail/363684",
+      "kind": "Federal notice",
+      "detail": "See the NSF 26-516 solicitation for program-specific guidance.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "364174",
+      "title": "Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)",
+      "sponsor": "National Energy Technology Laboratory",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-08",
+      "terms": "DE-FOA-0003641",
+      "url": "https://www.grants.gov/search-results-detail/364174",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "360366",
+      "title": "HEAL Initiative: Integrative Management of chronic Pain and OUD for Whole Recovery (IMPOWR) - Building Engagement, Assistance, Capacity, Outreach, and Networks (BEACON) Center (U2C Clinical Trial Not Allowed)",
+      "sponsor": "National Institutes of Health",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-26",
+      "terms": "RFA-DA-28-012",
+      "url": "https://www.grants.gov/search-results-detail/360366",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "362978",
+      "title": "Health and Extreme Weather Solutions-Focused Research Hubs (U54 - Clinical Trial Optional)",
+      "sponsor": "National Institutes of Health",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Forecast only",
+      "due": "Check for a posted solicitation",
+      "terms": "RFA-ES-28-002",
+      "url": "https://www.grants.gov/search-results-detail/362978",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "wildfire smoke"
+      ]
+    },
+    {
+      "id": "363929",
+      "title": "John H. Prescott Marine Mammal Rescue Assistance Grant",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-01",
+      "terms": "NOAA-NMFS-PRPO-2026-31863",
+      "url": "https://www.grants.gov/search-results-detail/363929",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "363880",
+      "title": "Landmarks of History and Culture and Summer Institutes",
+      "sponsor": "National Endowment for the Humanities",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-09",
+      "terms": "20261209-EDK-EDU",
+      "url": "https://www.grants.gov/search-results-detail/363880",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "364144",
+      "title": "Landscape Scale Restoration Grant Program for Non-Federal Lands",
+      "sponsor": "Forest Service",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-26",
+      "terms": "USDA-FS-2026-LSR",
+      "url": "https://www.grants.gov/search-results-detail/364144",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "air quality"
+      ]
+    },
+    {
+      "id": "364145",
+      "title": "Landscape Scale Restoration Grant Program for Tribes",
+      "sponsor": "Forest Service",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-26",
+      "terms": "USDA-FS-2026-LSR-TRIBAL",
+      "url": "https://www.grants.gov/search-results-detail/364145",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "air quality"
+      ]
+    },
+    {
+      "id": "329432",
+      "title": "Law &amp; Science (LS)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "PD-21-128Y",
+      "url": "https://www.grants.gov/search-results-detail/329432",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "359650",
+      "title": "Limited Competition: Superfund Hazardous Substance Research and Training Program (P42 Clinical Trial Optional)",
+      "sponsor": "National Institutes of Health",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-09-25",
+      "terms": "RFA-ES-27-004",
+      "url": "https://www.grants.gov/search-results-detail/359650",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "330296",
+      "title": "Long Term Research in Environmental Biology",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "21-544",
+      "url": "https://www.grants.gov/search-results-detail/330296",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "oceanography"
+      ]
+    },
+    {
+      "id": "348746",
+      "title": "Mgt, Species, Pollinators, Western Bumble bee Joint Base Elmendorf- Richardson, Alaska",
+      "sponsor": "Department of Defense",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "W9126G-23-2-SOI-3250",
+      "url": "https://www.grants.gov/search-results-detail/348746",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "341086",
+      "title": "Mid-Career Advancement (MCA)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-03-01",
+      "terms": "22-603",
+      "url": "https://www.grants.gov/search-results-detail/341086",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "345914",
+      "title": "MISSION ITALY ANNUAL PROGRAM STATEMENT 2023",
+      "sponsor": "U.S. Mission to Italy",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "2301",
+      "url": "https://www.grants.gov/search-results-detail/345914",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "336244",
+      "title": "Mission Spain Public Diplomacy 2022 Annual Program Statement",
+      "sponsor": "U.S. Mission to Spain",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "ESP22APS",
+      "url": "https://www.grants.gov/search-results-detail/336244",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364119",
+      "title": "National Adult Protective Services Training Center",
+      "sponsor": "Administration for Community Living",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Forecast only",
+      "due": "Check for a posted solicitation",
+      "terms": "HHS-2027-ACL-AOA-EJRC-0015",
+      "url": "https://www.grants.gov/search-results-detail/364119",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "345738",
+      "title": "National Center for Construction Safety and Health Research and Translation (U54)",
+      "sponsor": "Centers for Disease Control and Prevention - ERA",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-01",
+      "terms": "RFA-OH-24-001",
+      "url": "https://www.grants.gov/search-results-detail/345738",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364030",
+      "title": "National Digital Newspaper Program",
+      "sponsor": "National Endowment for the Humanities",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-13",
+      "terms": "20270113-PJ",
+      "url": "https://www.grants.gov/search-results-detail/364030",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "275109",
+      "title": "National Facilities",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "PD-05-1743",
+      "url": "https://www.grants.gov/search-results-detail/275109",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "364218",
+      "title": "National Produce Safety Partnership Program",
+      "sponsor": "Food and Drug Administration",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "PAR-27-010",
+      "url": "https://www.grants.gov/search-results-detail/364218",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "360183",
+      "title": "Naval Engineering Education Consortium (NEEC) Broad Agency Announcement for Fiscal Year 2026",
+      "sponsor": "NSWC Dahlgren",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "N00178-26-0001",
+      "url": "https://www.grants.gov/search-results-detail/360183",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "aerosols"
+      ]
+    },
+    {
+      "id": "344137",
+      "title": "Notice of Funding Opportunity (NOFO) SUSI Civic Engagement and Environmental Issues Selection Process",
+      "sponsor": "U.S. Mission to Spain",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "SPAINNOFOSUSI2023",
+      "url": "https://www.grants.gov/search-results-detail/344137",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "337460",
+      "title": "Notice of Intent: Program to End Modern Slavery FY 2022",
+      "sponsor": "Office to Monitor-Combat Trafficking in Persons",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "SFOP0008547",
+      "url": "https://www.grants.gov/search-results-detail/337460",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "352741",
+      "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+      "sponsor": "Naval Research Laboratory",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-30",
+      "terms": "N00173-24-S-BA01",
+      "url": "https://www.grants.gov/search-results-detail/352741",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate",
+        "oceanography",
+        "remote sensing",
+        "lidar",
+        "aerosols"
+      ]
+    },
+    {
+      "id": "254073",
+      "title": "Ocean Drilling Program",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "PD-14-5720",
+      "url": "https://www.grants.gov/search-results-detail/254073",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "climate",
+        "oceanography"
+      ]
+    },
+    {
+      "id": "344715",
+      "title": "Oceanographic Facilities and Equipment Support",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-11",
+      "terms": "23-525",
+      "url": "https://www.grants.gov/search-results-detail/344715",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "362715",
+      "title": "Outdoor Recreation Legacy Partnership Program (ORLP) Recurring Notice 5 Year",
+      "sponsor": "National Park Service",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2030-11-01",
+      "terms": "P26AS00125",
+      "url": "https://www.grants.gov/search-results-detail/362715",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "air quality",
+        "urban heat"
+      ]
+    },
+    {
+      "id": "349554",
+      "title": "Pioneering Aerospace Capabilities, Engineering and Research (PACER)",
+      "sponsor": "Air Force -- Research Lab",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "FA2391-23-S-2403",
+      "url": "https://www.grants.gov/search-results-detail/349554",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "aerosols"
+      ]
+    },
+    {
+      "id": "337086",
+      "title": "Public Health Crisis Response Cooperative Agreement",
+      "sponsor": "Centers for Disease Control - OPHPR",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-11",
+      "terms": "CDC-RFA-TP22-2201",
+      "url": "https://www.grants.gov/search-results-detail/337086",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364098",
+      "title": "Public Humanities Projects",
+      "sponsor": "National Endowment for the Humanities",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-16",
+      "terms": "20261209-GE-GI-BP-BR-GGX",
+      "url": "https://www.grants.gov/search-results-detail/364098",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "364271",
+      "title": "Research Facilities Act Program",
+      "sponsor": "National Institute of Food and Agriculture",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-03-15",
+      "terms": "USDA-NIFA-OP-012541",
+      "url": "https://www.grants.gov/search-results-detail/364271",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "364290",
+      "title": "Research for PFAS Destruction in Environmental Media",
+      "sponsor": "Environmental Protection Agency",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-20",
+      "terms": "EPA-OA-OASES-26-09",
+      "url": "https://www.grants.gov/search-results-detail/364290",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "362681",
+      "title": "Research Interests of the Air Force Office of Scientific Research",
+      "sponsor": "Air Force Office of Scientific Research",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "FA955026S0001",
+      "url": "https://www.grants.gov/search-results-detail/362681",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "330175",
+      "title": "Research Interests of the United States Air Force Academy (formerly USAFA-BAA-2021)",
+      "sponsor": "Air Force Academy",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "FA7000-21-S-0001",
+      "url": "https://www.grants.gov/search-results-detail/330175",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "280970",
+      "title": "RFI - DOE Infrastructure Work Scope Development",
+      "sponsor": "Idaho Field Office",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "DE-SOL-0008318",
+      "url": "https://www.grants.gov/search-results-detail/280970",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "280932",
+      "title": "RFI - DOE R",
+      "sponsor": "Idaho Field Office",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "DE-SOL-0008246",
+      "url": "https://www.grants.gov/search-results-detail/280932",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "363759",
+      "title": "ROSES 2025: A.16 Cryosphere",
+      "sponsor": "NASA Headquarters",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-04",
+      "terms": "NNH25ZDA001N-CRYO",
+      "url": "https://www.grants.gov/search-results-detail/363759",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "cryosphere"
+      ]
+    },
+    {
+      "id": "359996",
+      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
+      "sponsor": "NASA Headquarters",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-31",
+      "terms": "NNH25ZDA001N-RRNES",
+      "url": "https://www.grants.gov/search-results-detail/359996",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "361206",
+      "title": "ROSS Rapid Response Program",
+      "sponsor": "Department of Housing and Urban Development",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-25",
+      "terms": "PIH-ROSS-26-001",
+      "url": "https://www.grants.gov/search-results-detail/361206",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "363729",
+      "title": "SEFSC Bluefin Tuna Research Program",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-31",
+      "terms": "NOAA-NMFS-SE-2027-33642",
+      "url": "https://www.grants.gov/search-results-detail/363729",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "331415",
+      "title": "Solomon Islands Threshold Program Industry Day",
+      "sponsor": "Millennium Challenge Corporation",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "SI-INDUSTRY-DAY",
+      "url": "https://www.grants.gov/search-results-detail/331415",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "361876",
+      "title": "Specialty Crop Multi-State Grant Program 2026",
+      "sponsor": "Agricultural Marketing Service",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-04",
+      "terms": "USDA-AMS-TM-SCMP-G-26-0020",
+      "url": "https://www.grants.gov/search-results-detail/361876",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "339728",
+      "title": "Tactical Behaviors for Autonomous Maneuver",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "W911NF-22-S-0011",
+      "url": "https://www.grants.gov/search-results-detail/339728",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "lidar"
+      ]
+    },
+    {
+      "id": "361526",
+      "title": "The Genesis Mission: Transforming Science and Energy with AI",
+      "sponsor": "Office of Science",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-17",
+      "terms": "DE-FOA-0003612",
+      "url": "https://www.grants.gov/search-results-detail/361526",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "groundwater",
+        "remote sensing",
+        "aerosols",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "364008",
+      "title": "The Science, Mathematics and Research for Transformation (SMART) Scholarship for Service Program Cooperative Agreement",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-17",
+      "terms": "W911NF-27-R-A001",
+      "url": "https://www.grants.gov/search-results-detail/364008",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences",
+        "oceanography"
+      ]
+    },
+    {
+      "id": "364265",
+      "title": "The State Component of the National Cooperative Geologic Mapping Program",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-17",
+      "terms": "G27AS00148",
+      "url": "https://www.grants.gov/search-results-detail/364265",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "hydrology",
+        "geosciences",
+        "groundwater",
+        "lidar"
+      ]
+    },
+    {
+      "id": "362396",
+      "title": "Title XVI Water Reclamation and Reuse Projects",
+      "sponsor": "Bureau of Reclamation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-08-26",
+      "terms": "R26AS00079",
+      "url": "https://www.grants.gov/search-results-detail/362396",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "362063",
+      "title": "Transport Phenomena (TP)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "PD-26-366Y",
+      "url": "https://www.grants.gov/search-results-detail/362063",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "aerosols"
+      ]
+    },
+    {
+      "id": "334326",
+      "title": "Tribal Colleges and Universities Program (TCUP)",
+      "sponsor": "U.S. National Science Foundation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-11",
+      "terms": "21-595",
+      "url": "https://www.grants.gov/search-results-detail/334326",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "geosciences"
+      ]
+    },
+    {
+      "id": "355211",
+      "title": "U.S. EMBASSY TO LIBYA PAS ANNUAL PROGRAM STATEMENT",
+      "sponsor": "U.S. Mission to Tunisia",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Unusually distant source date · check sponsor instructions",
+      "terms": "OFOP0001473",
+      "url": "https://www.grants.gov/search-results-detail/355211",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "351231",
+      "title": "U.S. Mission Italy PDS Annual Program Statement",
+      "sponsor": "U.S. Mission to Italy",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "PDSITALYFY24",
+      "url": "https://www.grants.gov/search-results-detail/351231",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "344437",
+      "title": "U.S. Mission to the United Nations-Geneva, Small Grants Program",
+      "sponsor": "U.S. Mission to the United Nations",
+      "sector": "public",
+      "bucket": "verify",
+      "status": "Confirm timing with sponsor",
+      "due": "Deadline not supplied",
+      "terms": "GVA-SGP-2023-002",
+      "url": "https://www.grants.gov/search-results-detail/344437",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "347858",
+      "title": "UNITED STATES ARMY RESEARCH INSTITUTE FOR THE BEHAVIORAL AND SOCIAL SCIENCES (ARI) BROAD AGENCY ANNOUNCEMENT FOR BASIC, APPLIED, AND ADVANCED SCIENTIFIC RESEARCH",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-04-30",
+      "terms": "W911NF-23-S-0010",
+      "url": "https://www.grants.gov/search-results-detail/347858",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "325932",
+      "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
+      "sponsor": "Dept of the Army -- Materiel Command",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-03-31",
+      "terms": "W911NF-20-S-0008",
+      "url": "https://www.grants.gov/search-results-detail/325932",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "id": "329436",
+      "title": "University Nuclear Leadership Program&ndash; Scholarship and Fellowship Support",
+      "sponsor": "Idaho Field Office",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2030-10-14",
+      "terms": "DE-FOA-0002265",
+      "url": "https://www.grants.gov/search-results-detail/329436",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "climate",
+        "environmental justice"
+      ]
+    },
+    {
+      "id": "362325",
+      "title": "Updated National Dislocated Worker Grant Program Guidance and Application Information",
+      "sponsor": "Employment and Training Administration",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-12-31",
+      "terms": "ETA-TEGL-09-24-CH1",
+      "url": "https://www.grants.gov/search-results-detail/362325",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "325472",
+      "title": "USDA/USDOI Joint Fire Science Program (JFSP)",
+      "sponsor": "Bureau of Land Management",
+      "sector": "public",
+      "bucket": "forecast",
+      "status": "Older forecast · verify with sponsor",
+      "due": "Check for a posted solicitation",
+      "terms": "L20AS00080",
+      "url": "https://www.grants.gov/search-results-detail/325472",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "air quality"
+      ]
+    },
+    {
+      "id": "364196",
+      "title": "USGS Cooperative Landslide Hazard Mapping and Assessment Program Announcement for Fiscal Year 2027",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-01",
+      "terms": "G27AS00381",
+      "url": "https://www.grants.gov/search-results-detail/364196",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "climate",
+        "lidar"
+      ]
+    },
+    {
+      "id": "364278",
+      "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2026-12-30",
+      "terms": "G27AS00170",
+      "url": "https://www.grants.gov/search-results-detail/364278",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "hydrology",
+        "oceanography",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "362755",
+      "title": "WaterSMART Cooperative Watershed Management Program",
+      "sponsor": "Bureau of Reclamation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2028-02-15",
+      "terms": "R26AS00349",
+      "url": "https://www.grants.gov/search-results-detail/362755",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire"
+      ]
+    },
+    {
+      "id": "362394",
+      "title": "WaterSMART Enhancing Water Resources Projects",
+      "sponsor": "Bureau of Reclamation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-09-08",
+      "terms": "R26AS00017",
+      "url": "https://www.grants.gov/search-results-detail/362394",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "362395",
+      "title": "WaterSMART: Desalination Construction Projects",
+      "sponsor": "Bureau of Reclamation",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-08-26",
+      "terms": "R26AS00034",
+      "url": "https://www.grants.gov/search-results-detail/362395",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "groundwater"
+      ]
+    },
+    {
+      "id": "364129",
+      "title": "Young Faculty Award (YFA) 2027",
+      "sponsor": "DARPA - Defense Sciences Office",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-01-13",
+      "terms": "DARPARA2701",
+      "url": "https://www.grants.gov/search-results-detail/364129",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "remote sensing"
+      ]
+    }
+  ]
+}

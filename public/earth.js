@@ -59,20 +59,43 @@
     if(!matches.length)box.append(make('p','No reviewed program matched these terms. Try a broader term or search a sponsor below.'));
     sources();renderDigest();
   }
+  async function weekly(){
+    const remote='https://raw.githubusercontent.com/samiahmou/research-pathways-studio/main/docs/opportunities.json';
+    let snapshot,fallback=false;
+    for(const url of [remote,'/weekly-baseline.json']){
+      try{const res=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(7000)});if(!res.ok)continue;
+        const body=await res.json();if(body.version!==1||!Array.isArray(body.records)||!Array.isArray(body.sponsors)||!Number.isFinite(Date.parse(body.checked)))continue;
+        snapshot=body;fallback=url!==remote;break;
+      }catch{}
+    }
+    if(!snapshot){put('weeklyStatus','Weekly data is unavailable. Use the live search or open GitHub.');return;}
+    const s=snapshot,old=Date.now()-Date.parse(s.checked)>8*86400000;
+    put('weeklyStatus',(fallback?'Bundled copy · ':'')+(old?'Refresh overdue · ':'')+'Retrieved '+s.checked.slice(0,10)+' UTC. '+s.queries.length+' searches returned '+s.records.length+' distinct federal notices.');
+    const box=el('weeklyRows');box.replaceChildren();const allowed=u=>{try{return new URL(u).protocol==='https:';}catch{return false;}};
+    for(const r of s.sponsors){if(allowed(r.url))box.append(actionBar(anchor(r.title,r.url),make('span',r.sponsor+' · '+r.check+' · '+r.due)));}
+    const heads={posted:'Posted with a usable schedule',forecast:'Forecast notices',verify:'Timing needs sponsor confirmation',closed:'Listed date has passed'};
+    for(const key of Object.keys(heads)){
+      const records=s.records.filter(r=>r.bucket===key&&allowed(r.url));
+      const group=make('details','','earth-detail');group.append(make('summary',heads[key]+' ('+records.length+')'));
+      for(const r of records)group.append(actionBar(anchor(r.title,r.url),make('span',r.sponsor+' · '+r.due+' · '+r.queries.join(', '))));
+      box.append(group);
+    }
+  }
+  weekly();
   function feedAvailable(){return ['all','public'].includes(E().sector);}
   function findFederal(){
     const e=E(),q=e.query.trim(),id=++run;federal=[];fundQ='';el('earthFederal').replaceChildren();
     if(!feedAvailable()){put('earthFederalStatus','Choose Public agencies or All funding sectors to include this feed.');renderDigest();return;}
     if(q.length<2){put('earthFederalStatus','Enter two or more characters to search live notices.');renderDigest();return;}
     put('earthFederalStatus','Searching Grants.gov…');renderDigest();
-    api('/api/funding?q='+encodeURIComponent(q)).then(result=>{
-      if(id!==run)return;federal=result.rows;fundQ=q;
-      put('earthFederalStatus',result.total+' source matches. Displaying '+federal.length+' returned notices. Retrieved '+new Date(result.checked).toLocaleDateString()+'.');
-      el('earthFederal').replaceChildren(...federal.map(fundCard));renderDigest();
+    api('/api/funding?q='+encodeURIComponent(q)+'&mode='+el('earthMode').value).then(result=>{
+      if(id!==run)return;federal=result.rows.filter(r=>r.bucket!=='closed').sort((a,b)=>['posted','forecast','verify'].indexOf(a.bucket)-['posted','forecast','verify'].indexOf(b.bucket));fundQ=q;
+      put('earthFederalStatus',result.total+' Grants.gov matches for '+result.submitted+'. Displaying '+federal.length+' notices from the first page after date checks. Sponsor eligibility and topic fit need review. Retrieved '+new Date(result.checked).toLocaleDateString()+'.');
+      el('earthFederal').replaceChildren(...federal.map(fundCard));if(!federal.length)el('earthFederal').append(make('p',el('earthMode').value==='phrase'?'No notices match this phrase. Try Broad discovery or a related term.':'No federal notices matched this search. Try another term or a sponsor directory.'));renderDigest();
     }).catch(err=>{if(id!==run)return;put('earthFederalStatus',err.message+' ');el('earthFederalStatus').append(anchor('Open Grants.gov', 'https://www.grants.gov/search-grants?keywords='+encodeURIComponent(q)));renderDigest();});
   }
   function digestRows(){
-    const reviewed=earthMatches(E().query,E().sector),live=feedAvailable()&&fundQ===E().query.trim()?federal:[];
+    const reviewed=earthMatches(E().query,E().sector),live=feedAvailable()&&fundQ===E().query.trim()?federal.filter(r=>r.bucket==='posted'):[];
     return [...reviewed.slice(0,4),...live.slice(0,8-Math.min(4,reviewed.length)),...reviewed.slice(4)].slice(0,8);
   }
   function renderDigest(){
@@ -89,7 +112,7 @@
   on('earthDigestFile',()=>download('earth-funding-matches.txt',el('earthDigest').textContent,'text/plain'));
   on('earthAlert',async()=>{
     try{const res=await fetch('alert-template.js');if(!res.ok)throw Error();
-      const config={query:E().query.trim(),federal:feedAvailable(),catalog:earthMatches(E().query,E().sector).map(r=>({title:r.title,url:r.url,status:r.status,due:r.due,detail:r.detail})),sector:E().sector};
+      const config={endpoint:location.origin,mode:el('earthMode').value,query:E().query.trim(),federal:feedAvailable(),catalog:earthMatches(E().query,E().sector).map(r=>({title:r.title,url:r.url,status:r.status,due:r.due,detail:r.detail})),sector:E().sector};
       const script='const PROFILE = '+JSON.stringify(config,null,2)+';\n'+await res.text();download('EarthScienceFundingAlert.gs',script,'text/plain');put('earthEmailStatus','Downloaded. Installation and cancellation steps are above.');}
     catch{put('earthEmailStatus','The alert file could not be downloaded. Try again.');}
   });
@@ -99,6 +122,7 @@
     if(tab==='papers')searchPapers();
     if(tab==='members')drawMembers();
   }
+  el('earthMode').addEventListener('change',findFederal);
   el('earthSearch').addEventListener('submit',applySearch);el('earthSector').addEventListener('change',applySearch);
   let paperRun=0;
   function scholarLinks(){
@@ -110,7 +134,7 @@
     if(q.length<2){put('earthPaperStatus','Enter a research topic to search Crossref.');return;}
     put('earthPaperStatus','Searching Crossref journal records…');
     try{const rs=await api('/api/journals?q='+encodeURIComponent(q));if(id!==paperRun)return;
-      currentPapers=rs.rows;put('earthPaperStatus',rs.total+' records found. Showing '+rs.rows.length+'. Check the article type, review status and full text at the publisher before interpreting findings.');
+      currentPapers=rs.rows;put('earthPaperStatus',rs.total+' records found. Showing '+rs.rows.length+'. Obvious announcements are omitted. Check the article type, review status and full text at the publisher before interpreting findings.');
       renderPaperResults();}
     catch(err){if(id!==paperRun)return;put('earthPaperStatus',err.message+' Search Google Scholar above or open the worked reading set.');}
   }

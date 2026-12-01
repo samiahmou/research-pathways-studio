@@ -33,12 +33,11 @@ function checkEarthFunding(){
     }
     if(PROFILE.federal){
       try{
-        const response=UrlFetchApp.fetch('https://api.grants.gov/v1/api/search2',{method:'post',contentType:'application/json',payload:JSON.stringify({keyword:PROFILE.query,oppStatuses:'forecasted|posted',rows:30,startRecordNum:0}),muteHttpExceptions:true});
-        const data=JSON.parse(response.getContentText());if(response.getResponseCode()!==200||Number(data.errorcode)!==0||!Array.isArray(data.data.oppHits))throw Error();
-        for(const r of data.data.oppHits){
-          if(!/^\d+$/.test(r.id))continue;
-          const key='f'+r.id,hash=fundingHash([r.title,r.oppStatus,r.closeDate,r.lastUpdatedDate].join('|'));
-          if(old[key]!==hash)fresh.push((old[key]?'Changed federal notice: ':'Federal notice: ')+r.title+'\n'+(r.agencyName||r.agencyCode||'')+' · '+r.oppStatus+' · '+(r.closeDate||'See sponsor for date')+'\nhttps://www.grants.gov/search-results-detail/'+r.id);
+        const response=UrlFetchApp.fetch(PROFILE.endpoint+'/api/funding?q='+encodeURIComponent(PROFILE.query)+'&mode='+encodeURIComponent(PROFILE.mode||'phrase'),{muteHttpExceptions:true});
+        const data=JSON.parse(response.getContentText());if(response.getResponseCode()!==200||!Array.isArray(data.rows))throw Error();
+        for(const r of data.rows.filter(row=>row.bucket==='posted')){
+          const key='f'+r.id,hash=fundingHash([r.title,r.status,r.due].join('|'));
+          if(old[key]!==hash)fresh.push((old[key]?'Changed federal notice: ':'Federal notice: ')+r.title+'\n'+r.sponsor+' · '+r.status+' · '+r.due+'\n'+r.url);
           next[key]=hash;
         }
       }catch(e){unavailable.push('Grants.gov');}
