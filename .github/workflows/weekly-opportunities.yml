@@ -1,0 +1,39 @@
+name: Weekly Earth science opportunities
+on:
+  schedule:
+    - cron: '23 12 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/weekly-opportunities.yml'
+      - 'scripts/refresh-opportunities.mjs'
+      - 'worker/index.js'
+      - 'public/earth-data.js'
+permissions:
+  contents: write
+concurrency:
+  group: weekly-earth-opportunities
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/refresh-opportunities.mjs
+      - name: Publish checked data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/opportunities.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh weekly Earth science opportunities"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
