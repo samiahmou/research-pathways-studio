@@ -45,11 +45,15 @@ async function searchFunding(q,offset,broad){
   const records=hits.filter(r=>/^\d+$/.test(r.id)&&r.title).map(r=>federalRecord(r,today));
   return {source:'Grants.gov',mode:broad?'broad':'phrase',submitted,checked:new Date().toISOString(),total,returned:hits.length,rows:records};
 }
+function journalNotice(title){
+  return /^(?:announcement\b|preface\s*[:\-]|acknowledg(?:e)?ments? to (?:the )?reviewers\b|table of contents$|editorial board$)/i.test(title)
+    || /\bbest (?:paper|guest editor|reviewer) awards?\b/i.test(title);
+}
 async function searchJournals(q){
   const params=new URLSearchParams({'query.bibliographic':q,filter:'type:journal-article',rows:'24',sort:'relevance'});
   const data=await upstream('https://api.crossref.org/works?'+params);
   if(!Array.isArray(data.message?.items))throw fail(502,'Crossref did not return journal records.');
-  const rows=data.message.items.filter(r=>safeDoi(r.DOI)&&r.title?.[0]&&!/^(?:announcement\b|best (?:paper|guest editor) award\b|table of contents$|editorial board$)/i.test(safeText(r.title[0],520))).map(r=>({
+  const rows=data.message.items.filter(r=>safeDoi(r.DOI)&&r.title?.[0]&&!journalNotice(safeText(r.title[0],520))).map(r=>({
     doi:r.DOI,title:safeText(r.title[0],520),journal:safeText(r['container-title']?.[0],180),year:r.published?.['date-parts']?.[0]?.[0]||null,
     abstract:safeText(r.abstract,2500),authors:(r.author||[]).slice(0,20).map(a=>({name:safeText([a.given,a.family].filter(Boolean).join(' ')||a.name,140),aff:safeText(a.affiliation?.[0]?.name,200),orcid:/^https?:\/\/orcid\.org\/[\dX-]+$/i.test(a.ORCID||'')?a.ORCID:''})).filter(a=>a.name)
   }));
