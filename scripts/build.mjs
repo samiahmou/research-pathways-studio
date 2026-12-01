@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-const types={html:'text/html',css:'text/css',js:'text/javascript',md:'text/markdown'};
+const types={json:'application/json',html:'text/html',css:'text/css',js:'text/javascript',md:'text/markdown'};
 const assets={};
 for(const name of await fs.readdir('public')){
   const mime=types[name.split('.').pop()];
