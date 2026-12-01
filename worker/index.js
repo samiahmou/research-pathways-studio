@@ -9,16 +9,47 @@ async function upstream(url,options={}){
   if(!response.ok)throw fail(502,'The source returned '+response.status+'. Try again later or use its website.');
   return response.json();
 }
-async function searchFunding(q){
-  const api=await upstream('https://api.grants.gov/v1/api/search2',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({keyword:q,rows:30,oppStatuses:'forecasted|posted',startRecordNum:0})});
-  if(Number(api.errorcode)!==0||!Array.isArray(api.data?.oppHits))throw fail(502,'Grants.gov did not return a usable result set.');
-  return {source:'Grants.gov',checked:new Date().toISOString(),total:api.data.hitCount,rows:api.data.oppHits.filter(r=>/^\d+$/.test(r.id)).map(r=>({title:safeText(r.title,450),sponsor:safeText(r.agencyName||r.agencyCode,180),sector:'public',status:safeText(r.oppStatus,50),due:safeText(r.closeDate,50)||'Deadline not supplied',terms:safeText(r.number,120),url:'https://www.grants.gov/search-results-detail/'+r.id,kind:'Live federal notice',tags:'',detail:'Read the notice for eligibility, scope, amendments and required preliminary steps.'}))};
+function sourceDate(raw){
+  const m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(raw||'');
+  if(!m)return '';
+  const iso=m[3]+'-'+m[1]+'-'+m[2],date=new Date(iso+'T00:00:00Z');
+  return Number.isFinite(+date)&&date.toISOString().startsWith(iso)?iso:'';
+}
+function federalRecord(r,today){
+  const deadline=sourceDate(r.closeDate),opened=sourceDate(r.openDate);
+  const distant=deadline && Number(deadline.slice(0,4))>Number(today.slice(0,4))+10;
+  const rolling=r.number?.toUpperCase()==='26-516'||String(r.id)==='363684';
+  const forecast=r.oppStatus==='forecasted';
+  let bucket='verify',status='Confirm timing with sponsor',due='Deadline not supplied';
+  if(rolling && r.oppStatus==='posted'){
+    bucket='posted';status='NSF accepts proposals at any time';due='Rolling';
+  }else if(deadline && !distant && deadline<today){
+    bucket='closed';status='Listed date has passed';due=deadline;
+  }else if(forecast){
+    bucket='forecast';status='Forecast only';due='Check for a posted solicitation';
+    if(opened && Date.parse(today)-Date.parse(opened)>366*86400000)status='Older forecast · verify with sponsor';
+  }else if(r.oppStatus==='posted' && deadline && !distant){
+    bucket='posted';status='Posted · check eligibility and preliminary steps';due=deadline;
+  }else if(distant){due='Unusually distant source date · check sponsor instructions';}
+  else if(r.closeDate){due='Unrecognized source date · check sponsor instructions';}
+  return {id:String(r.id),title:safeText(r.title,450),sponsor:safeText(r.agencyName||r.agency||r.agencyCode,180),sector:'public',bucket,status,due,terms:safeText(r.number,120),url:'https://www.grants.gov/search-results-detail/'+r.id,kind:'Federal notice',detail:rolling?'See the NSF 26-516 solicitation for program-specific guidance.':'Read the full notice for scope, eligibility, amendments and required preliminary steps.'};
+}
+async function searchFunding(q,offset,broad){
+  const term=q.replace(/["“”]/g,' ').replace(/\bsea[-‐‑–]ice\b/gi,'sea ice').replace(/\s+/g,' ').trim();
+  if(term.length<2)throw fail(400,'Enter a keyword or phrase.');
+  const submitted=!broad && /[\s.\-\d]/.test(term)?'"'+term+'"':term;
+  const api=await upstream('https://api.grants.gov/v1/api/search2',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({keyword:submitted,rows:30,oppStatuses:'forecasted|posted',startRecordNum:offset})});
+  const hits=api.data?.oppHits,total=Number(api.data?.hitCount);
+  if(Number(api.errorcode)!==0||!Array.isArray(hits)||!Number.isSafeInteger(total)||total<0)throw fail(502,'Grants.gov did not return a usable result set.');
+  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const records=hits.filter(r=>/^\d+$/.test(r.id)&&r.title).map(r=>federalRecord(r,today));
+  return {source:'Grants.gov',mode:broad?'broad':'phrase',submitted,checked:new Date().toISOString(),total,returned:hits.length,rows:records};
 }
 async function searchJournals(q){
   const params=new URLSearchParams({'query.bibliographic':q,filter:'type:journal-article',rows:'24',sort:'relevance'});
   const data=await upstream('https://api.crossref.org/works?'+params);
   if(!Array.isArray(data.message?.items))throw fail(502,'Crossref did not return journal records.');
-  const rows=data.message.items.filter(r=>safeDoi(r.DOI)&&r.title?.[0]).map(r=>({
+  const rows=data.message.items.filter(r=>safeDoi(r.DOI)&&r.title?.[0]&&!/^(?:announcement\b|best (?:paper|guest editor) award\b|table of contents$|editorial board$)/i.test(safeText(r.title[0],520))).map(r=>({
     doi:r.DOI,title:safeText(r.title[0],520),journal:safeText(r['container-title']?.[0],180),year:r.published?.['date-parts']?.[0]?.[0]||null,
     abstract:safeText(r.abstract,2500),authors:(r.author||[]).slice(0,20).map(a=>({name:safeText([a.given,a.family].filter(Boolean).join(' ')||a.name,140),aff:safeText(a.affiliation?.[0]?.name,200),orcid:/^https?:\/\/orcid\.org\/[\dX-]+$/i.test(a.ORCID||'')?a.ORCID:''})).filter(a=>a.name)
   }));
@@ -78,7 +109,9 @@ export default {async fetch(request,env){
   try{
     if(['/api/funding','/api/journals'].includes(url.pathname)&&request.method==='GET'){
       const q=clean(url.searchParams.get('q'),180);if(q.length<2)throw fail(400,'Enter at least two characters.');
-      return json(await (url.pathname==='/api/funding'?searchFunding(q):searchJournals(q)));
+      const offset=Number(url.searchParams.get('offset')||0);
+      if(!Number.isSafeInteger(offset)||offset<0||offset>100000)throw fail(400,'Invalid offset.');
+      return json(await (url.pathname==='/api/funding'?searchFunding(q,offset,url.searchParams.get('mode')==='broad'):searchJournals(q)));
     }
     if(url.pathname.startsWith('/api/'))return await members(request,url,env.TRUST_PLATFORM_IDENTITY === 'true' ? env.BUCKET : null);
     if(!['GET','HEAD'].includes(request.method))return new Response('Method unavailable',{status:405});
