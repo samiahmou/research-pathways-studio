@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-01T20:56:19.620Z",
+  "checked": "2026-12-01T21:02:04.115Z",
   "queries": [
     {
       "topic": "wildfire",
@@ -120,7 +120,7 @@
       "sector": "public",
       "url": "https://www.nsf.gov/funding/opportunities/geo-core-geosciences-core-research-atmospheric-geospace-earth-ocean/nsf26-516/solicitation",
       "due": "Rolling",
-      "check": "Guidance needs review",
+      "check": "Program wording found · confirm eligibility",
       "descriptionReviewed": "2026-12-01"
     },
     {
@@ -129,7 +129,7 @@
       "sector": "private",
       "url": "https://aws.amazon.com/earth/research-credits/",
       "due": "Rolling",
-      "check": "Source response unavailable",
+      "check": "Program wording found · confirm eligibility",
       "descriptionReviewed": "2026-12-01"
     },
     {
