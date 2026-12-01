@@ -1,0 +1,13 @@
+{
+  "name": "research-pathways-studio",
+  "description": "An Earth system science discovery and proposal mentorship workspace for STEM researchers.",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs"
+  }
+}

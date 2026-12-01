@@ -1,0 +1,7 @@
+/dist/
+/node_modules/
+/.openai/
+/.sites-runtime/
+/.dev.vars
+/.env
+/.env.*
