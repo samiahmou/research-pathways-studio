@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Command Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#EEEDE6,#121A16);--card:light-dark(#F7F6F1,#1A2520);--ink:light-dark(#1E3A2F,#E6EDE7);--body:light-dark(#2B3A33,#C9D3CC);--mute:light-dark(#66716A,#94A098);--rule:light-dark(#CFCCC0,#2E3B34);--tint:light-dark(#E4E5DA,#1F2C26);--human:light-dark(#8A5A2B,#E0A866);--ok:light-dark(#3F7D5C,#7CC39B);--warn:light-dark(#A2492F,#E58B6E)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;color:var(--ink);margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,46px)}h1 em,h2 em{font-style:italic}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:20px;font-weight:600}
+b{color:var(--ink)}
+.band{padding:clamp(20px,3.5vw,44px) max(5vw,16px);max-width:1240px;margin:0 auto}
+header.band{padding-bottom:8px}
+.sub{color:var(--mute);margin:8px 0 0;max-width:72ch}
+nav{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--rule);padding:0 max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{padding:12px;min-height:44px;color:var(--mute);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--human);outline-offset:2px}
+section{display:none}section.on{display:block}
+.grid{display:grid;gap:16px}
+.board{grid-template-columns:repeat(4,minmax(0,1fr))}
+.col{background:var(--tint);border-radius:10px;padding:12px;min-height:180px}
+.col h3{font-size:18px;display:flex;justify-content:space-between;margin-bottom:10px}
+.col h3 span{font-family:"Source Sans 3";font-size:14px;color:var(--mute)}
+.col.hum{background:light-dark(#EFE3CF,#2A2418)}.col.hum h3{color:var(--human)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:12px;margin-bottom:10px}
+.card p{margin:4px 0;font-size:15px}.meta{color:var(--mute);font-size:14px}
+.chk{color:var(--human);font-size:14px;font-weight:600}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+button{font:600 15px "Source Sans 3",sans-serif;min-height:40px;padding:6px 12px;border-radius:6px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.x{min-height:32px;padding:2px 8px;font-size:13px;color:var(--mute)}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--card);color:var(--ink);min-height:44px;width:100%}
+textarea{min-height:90px;resize:vertical}
+form.add{display:grid;gap:8px;margin:14px 0 18px;padding:14px;border:1px dashed var(--rule);border-radius:10px}
+form.add .f{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+form.add legend{font-weight:700;color:var(--ink);font-size:14px}
+.flow{display:flex;flex-wrap:wrap;margin:14px 0 4px}
+.flow span{font-size:14px;font-weight:600;padding:6px 10px;border:1px solid var(--rule);background:var(--card);color:var(--ink)}
+.flow span+span{border-left:0}.flow span.h{background:var(--human);color:var(--bg);border-color:var(--human)}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+pre{white-space:pre-wrap;background:var(--tint);border-left:3px solid var(--ink);padding:10px 12px;margin:8px 0;font:14px/1.5 ui-monospace,Menlo,monospace;color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th{text-align:left;font-size:14px;color:var(--mute);font-weight:700;border-bottom:1.5px solid var(--rule);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--rule);padding:10px 10px 10px 0;vertical-align:top;font-size:15px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;background:var(--tint);color:var(--ink)}
+.p-open{background:light-dark(#DCEBDF,#1E3328);color:var(--ok)}.p-closed{background:light-dark(#F3DCD4,#3A2520);color:var(--warn)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:8px 0 0;font-size:14px}dt{color:var(--mute)}dd{margin:0}
+.qa label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.qa input[type=checkbox]{width:22px;height:22px;min-height:22px;margin-top:2px;flex:none}
+.gate{margin-top:16px;padding:16px;border-radius:10px;font-weight:700;font-size:18px}
+.gate.no{background:light-dark(#F3DCD4,#3A2520);color:var(--warn)}.gate.yes{background:light-dark(#DCEBDF,#1E3328);color:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+.stat{border-top:2px solid var(--ink);padding-top:8px}.stat .v{font:400 clamp(28px,4vw,42px)/1 Newsreader,Georgia,serif;color:var(--ink)}.stat .l{font-size:14px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.empty{color:var(--mute);font-style:italic;padding:8px 0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(max-width:900px){.board,.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.board,.two,.three,.stats{grid-template-columns:minmax(0,1fr)}nav a{padding:10px 8px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style></head>
+<body>
+<header class="band">
+ <h1><span id="teamName">Research</span> <em>Command Deck</em></h1>
+ <p class="sub">Run projects, reusable AI workflows, funding, agents and quality checks in one place. <b>AI drafts. A named human verifies.</b> Everything you enter is saved in this browser only. Use <a href="#settings">Settings</a> to export a backup or share a copy with your team.</p>
+ <p class="sub" style="margin-top:6px;font-size:13px;opacity:.85">Created by Samiah Moustafa, Ph.D. · December 2026</p>
+</header>
+<nav id="tabs" aria-label="Views"></nav>
+
+<section id="today" class="band"></section>
+
+<section id="portfolio" class="band">
+ <h2>Portfolio engine: <em>from one result to the next proposal</em></h2>
+ <p class="sub">Use AI to turn a study's limitations into next questions, funding targets and collaborators. Then <b>you</b> decide which question matters, check the logic, and build the relationships yourself.</p>
+ <div class="flow"><span>Results</span><span>Gaps</span><span>Questions</span><span>Solicitation</span><span>Collaborator</span><span class="h">Human judgment</span><span>Proposal</span></div>
+ <table class="stack"><thead><tr><th>Gap</th><th>Next question</th><th>Funding target</th><th>Collaborators</th><th>Human keeps</th><th></th></tr></thead><tbody id="pf"></tbody></table>
+ <form class="add" data-list="portfolio"><legend>Add a gap</legend><div class="f">
+  <input name="gap" placeholder="Gap or limitation" required aria-label="Gap"><input name="q" placeholder="Testable question" aria-label="Question">
+  <input name="fund" placeholder="Funding target" aria-label="Funding target"><input name="collab" placeholder="Collaborators (public authors, programs)" aria-label="Collaborators">
+  <input name="human" placeholder="What the human decides" aria-label="Human keeps"></div><button class="pri">Add gap</button></form>
+ <div class="grid two">
+  <div class="card"><h3>Prompt: gaps to questions</h3><pre>From this public summary, list each stated limitation. For each, propose one yes-or-no research question, the data needed, and the result that would change the conclusion. Add nothing that is not in the text.</pre><button data-copy="From this public summary, list each stated limitation. For each, propose one yes-or-no research question, the data needed, and the result that would change the conclusion. Add nothing that is not in the text.">Copy prompt</button></div>
+  <div class="card"><h3>Prompt: open the door</h3><pre>Draft a 120-word note to the author of [paper] connecting their finding on [X] to our result on [Y]. Propose one specific 20-minute conversation. No flattery, no attachments.</pre><button data-copy="Draft a 120-word note to the author of [paper] connecting their finding on [X] to our result on [Y]. Propose one specific 20-minute conversation. No flattery, no attachments.">Copy prompt</button><p class="chk">Human check: read their paper first, rewrite it in your voice, send it yourself</p></div>
+ </div>
+</section>
+
+<section id="projects" class="band">
+ <h2>Project board</h2>
+ <p class="sub">Every card names the <b>human check</b> it needs. Nothing reaches Done without passing through Human review.</p>
+ <form class="add" data-list="cards"><legend>Add a task</legend><div class="f">
+  <input name="t" placeholder="Task or study" required aria-label="Task"><input name="o" placeholder="Owner" aria-label="Owner"><input name="c" placeholder="Human check, e.g. PI verifies dates" aria-label="Human check"></div><button class="pri">Add to Idea</button></form>
+ <div class="grid board" id="board"></div>
+</section>
+
+<section id="workflows" class="band">
+ <h2>Workflow recipes</h2>
+ <p class="sub">Reusable prompts, each with a data tier and a human sign-off. Copy one, paste it into a tool approved for that data, then run the check.</p>
+ <form class="add" data-list="recipes"><legend>Add a recipe</legend><div class="f">
+  <input name="n" placeholder="Recipe name" required aria-label="Recipe name"><select name="tier" aria-label="Data tier"><option>Public</option><option>Approved tools only</option></select><input name="h" placeholder="Human check" aria-label="Human check"></div>
+  <textarea name="p" placeholder="Prompt text" required aria-label="Prompt"></textarea><button class="pri">Add recipe</button></form>
+ <div class="grid two" id="recipes"></div>
+</section>
+
+<section id="funding" class="band">
+ <h2>Funding pipeline</h2>
+ <p class="sub">Map each study to a program. <b>Verify every date on the sponsor's own page</b> before planning.</p>
+ <table class="stack"><thead><tr><th>Program</th><th>Fits</th><th>Award</th><th>Status</th><th>Timing</th><th></th></tr></thead><tbody id="fund"></tbody></table>
+ <form class="add" data-list="funding"><legend>Add a program</legend><div class="f">
+  <input name="p" placeholder="Program name" required aria-label="Program"><input name="u" placeholder="Link (https://…)" aria-label="Link"><input name="f" placeholder="Fits which study" aria-label="Fits"><input name="a" placeholder="Award size" aria-label="Award">
+  <select name="st" aria-label="Status"><option value="watch">Watch</option><option value="open">Open</option><option value="closed">Closed</option></select><input name="s" placeholder="Timing note" aria-label="Timing"></div><button class="pri">Add program</button></form>
+</section>
+
+<section id="agents" class="band">
+ <h2>Agent roster</h2>
+ <p class="sub">Give each AI assistant <b>one job</b>, a data tier, a list of things it must never do, a self-check loop and a named human verifier.</p>
+ <form class="add" data-list="agents"><legend>Add an agent</legend><div class="f">
+  <input name="n" placeholder="Agent name" required aria-label="Agent name"><input name="j" placeholder="Its one job" aria-label="Job"><input name="d" placeholder="Data tier" aria-label="Data tier">
+  <input name="x" placeholder="Never does" aria-label="Never"><input name="l" placeholder="Self-check loop" aria-label="Loop"><input name="v" placeholder="Human verifier" aria-label="Verifier"></div><button class="pri">Add agent</button></form>
+ <div class="grid three" id="agentGrid"></div>
+</section>
+
+<section id="office" class="band">
+ <h2>Back office: <em>Claude drafts, people decide</em></h2>
+ <p class="sub">AI drafts, sorts and summarizes. It does not replace HR, finance, legal or your grants office. Use approved tools for internal data.</p>
+ <div class="grid three" id="officeGrid"></div>
+</section>
+
+<section id="qaqc" class="band">
+ <h2>QA/QC gate</h2>
+ <p class="sub">Run this before any AI-assisted output leaves your hands: a proposal section, a figure, an email, a budget.</p>
+ <div class="qa" id="qa"></div>
+ <div class="gate no" id="gate" role="status"></div>
+ <form class="add" data-list="qaItems"><legend>Add a check</legend><input name="t" placeholder="New checklist item" required aria-label="Checklist item"><button class="pri">Add check</button></form>
+ <div class="row"><button id="qaReset">Clear ticks</button></div>
+</section>
+
+<section id="settings" class="band">
+ <h2>Settings and data</h2>
+ <p class="sub">Your data lives in this browser. Export it to back it up or send it to a colleague, who can import it into their own copy.</p>
+ <div class="grid two">
+  <div class="card"><h3>Your team</h3><p class="meta">Shown in the page title</p><input id="teamInput" placeholder="e.g. Urban Climate Lab" aria-label="Team name"><div class="row"><button class="pri" id="teamSave">Save name</button></div></div>
+  <div class="card"><h3>Start over</h3><p class="meta">Load the worked example (a fictional urban heat program), or start with empty lists</p><div class="row"><button id="loadSample">Load sample program</button><button id="startBlank">Start blank</button></div></div>
+  <div class="card"><h3>Export</h3><p class="meta">Download a JSON backup of everything</p><div class="row"><button class="pri" id="exportBtn">Download backup</button><button id="copyBtn">Copy as text</button></div></div>
+  <div class="card"><h3>Import</h3><p class="meta">Load a backup file. This replaces what is here now.</p><input type="file" id="importFile" accept="application/json,.json" aria-label="Backup file"></div>
+ </div>
+ <p class="note">Data rule: public information can go into any reputable tool. Internal drafts and unpublished data go only into tools your institution approves. CUI, export-controlled data, IRB-restricted data, personal information and proposals you are reviewing never go into AI tools.</p>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1700)};
+const KEY='rcd-v2';
+
+const SAMPLE={team:'Research',
+cards:[
+{t:'Study 1 · Street-level heat from public satellite data',o:'Study lead',c:'Sensor readings as reference; PI approves design',s:1},
+{t:'Study 2 · Low-cost sensor network check',o:'Co-PI',c:'Calibration reviewed by an instrument specialist',s:0},
+{t:'Literature sweep for the next proposal',o:'Literature agent',c:'Every DOI opened by a person',s:2},
+{t:'One-page concept for the next funding cycle',o:'PI',c:'Grants office checks eligibility and dates',s:1},
+{t:'Share AI cookbook with the team',o:'Lead',c:'Links checked before sending',s:3}],
+portfolio:[
+{gap:'Satellite land surface temperature is coarser than a city block',q:'Can sharpened satellite data match street-level sensor readings within 1 °C?',fund:'NASA ROSES · NSF Geosciences',collab:'City sustainability office · local universities',human:'Is the sensor network a fair reference?'},
+{gap:'Most heat maps show daytime heat; nights matter most for health',q:'Do daytime hot spots stay hottest at night?',fund:'NOAA Climate Program Office',collab:'Public health researchers',human:'Which health outcomes the team may claim'},
+{gap:'Tree-planting plans rarely track cooling after planting',q:'Do blocks with new trees cool measurably within five years?',fund:'NSF Geosciences · city or state climate grants',collab:'Urban forestry programs · community groups',human:'Causal claims and data-use terms'}],
+recipes:[
+{n:'Literature sweep',tier:'Public',p:'Search for peer-reviewed work from the last three years on [topic]. Give authors, year, journal and DOI. Write "none found" if you cannot verify one.',h:'Open every DOI before citing it'},
+{n:'Gap to question',tier:'Public',p:'From this summary, list each stated limitation. For each, propose one testable question, the data needed, and the result that would change the conclusion.',h:'The team picks which gap matters'},
+{n:'Testable question',tier:'Public',p:'Rewrite this research idea as a yes-or-no question a reviewer can score: name the comparison, the measure and what failure looks like. Keep my claims; add none.',h:'The PI owns every claim'},
+{n:'Skeptical reviewer',tier:'Public',p:'Act as a skeptical expert reviewer of this conclusion and evidence. List the five strongest objections, including confounders and sample size. Do not propose new conclusions.',h:'You decide which objections are valid'},
+{n:'Budget table draft',tier:'Approved tools only',p:'Turn these line items into a budget table by year: personnel, equipment, travel, indirect costs. Mark every number you assumed with [ASSUMED].',h:'Grants office verifies rates and totals'},
+{n:'Meeting to actions',tier:'Approved tools only',p:'From these notes, list decisions, owners, due dates and open questions. Do not invent owners or dates; mark gaps as [UNASSIGNED].',h:'Meeting lead confirms before sending'}],
+funding:[
+{p:'NASA ROSES',u:'https://science.nasa.gov/researchers/sara/grant-solicitations',f:'Study 1',a:'Varies',st:'watch',s:'Annual; check NSPIRES'},
+{p:'NSF Directorate for Geosciences',u:'https://www.nsf.gov/geo',f:'Study 2',a:'Varies',st:'watch',s:'Several programs; check each solicitation'},
+{p:'NOAA Climate Program Office',u:'https://cpo.noaa.gov/funding-opportunities/',f:'Night-heat question',a:'Varies',st:'watch',s:'Competitions announced yearly'}],
+agents:[
+{n:'Funding scout',j:'Runs saved funding searches weekly',d:'Public',x:'Email a PI directly',l:'Re-checks dates against the sponsor page',v:'PI'},
+{n:'Literature triage',j:'Finds and sorts recent papers',d:'Public',x:'Cite unopened sources',l:'Flags any DOI it cannot resolve',v:'Study lead'},
+{n:'Draft writer',j:'First drafts of aims and summaries',d:'Public / approved',x:'Add claims not in the source',l:'Lists every claim with its source',v:'PI'},
+{n:'Budget builder',j:'Formats budget tables',d:'Approved only',x:'Invent rates',l:'Marks assumed numbers',v:'Grants office'},
+{n:'Meeting recap',j:'Turns notes into actions',d:'Approved only',x:'Send without review',l:'Marks unassigned owners',v:'Meeting lead'},
+{n:'QA checker',j:'Runs the QA/QC gate',d:'Matches source',x:'Approve its own work',l:'Compares output to source line by line',v:'Named human'}],
+qaItems:['Every fact traces to a source I opened myself','No restricted, IRB, CUI, PII or unpublished data went into a non-approved tool','Numbers recalculated or checked against the original','No new claims beyond what the source supports','AI use disclosed where the sponsor or journal asks','Co-authors or owners approved anything unpublished','A named human signed off: me'],
+qa:[]};
+const BLANK={team:'Research',cards:[],portfolio:[],recipes:[],funding:[],agents:[],qaItems:SAMPLE.qaItems.slice(),qa:[]};
+
+const OFFICE=[
+{n:'HR',d:['Job descriptions and postings','Onboarding checklists','Plain-language policy summaries'],k:'Hiring, performance and anything with personal data stay human.'},
+{n:'Finance',d:['Budget tables and justifications','Burn-rate summaries from exports','Variance explanations to review'],k:'Rates, totals, approvals and payments stay human.'},
+{n:'Legal & compliance',d:['Plain-language agreement summaries','Clause comparison checklists','Data-management plan drafts'],k:'Legal advice, signatures and export-control calls stay with counsel.'},
+{n:'Communications',d:['Newsletter and press drafts','Plain-language science summaries','Talk outlines and slide notes'],k:'Unpublished results need author approval.'},
+{n:'Project management',d:['Timelines and milestones','Meeting notes into actions','Weekly status summaries'],k:'Priorities and commitments stay with the PI.'},
+{n:'Research operations',d:['Literature sweeps','Code scaffolds and documentation','Proposal outlines and compliance checklists'],k:'Novel claims, analysis choices and authorship stay human.'}];
+
+const clone=o=>JSON.parse(JSON.stringify(o));
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}
+if(!S||typeof S!=='object')S=clone(SAMPLE);
+else if((S.portfolio||[]).some(g=>{let h=5381;for(const c of String(g.gap||''))h=((h*33)^c.charCodeAt(0))>>>0;return h===2791420523})){S.cards=clone(SAMPLE.cards);S.portfolio=clone(SAMPLE.portfolio);S.funding=clone(SAMPLE.funding)}
+for(const k of Object.keys(BLANK))if(S[k]===undefined)S[k]=clone(BLANK[k]);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+const VIEWS=[['today','Today'],['portfolio','Portfolio engine'],['projects','Projects'],['workflows','Workflows'],['funding','Funding'],['agents','Agents'],['office','Back office'],['qaqc','QA/QC'],['settings','Settings']];
+const COLS=['Idea','Drafting','Human review','Done'];
+const ST={open:['p-open','Open'],watch:['','Watch'],closed:['p-closed','Closed']};
+
+function renderTabs(){const cur=(location.hash||'#today').slice(1);const v=VIEWS.some(x=>x[0]===cur)?cur:'today';
+ document.getElementById('tabs').innerHTML=VIEWS.map(([id,l])=>`<a href="#${id}" ${id===v?'aria-current="page"':''}>${l}</a>`).join('');
+ document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===v));}
+
+function renderToday(){const inRev=S.cards.filter(c=>c.s===2),open=S.cards.filter(c=>c.s<3).length,done=S.qa.filter(Boolean).length;
+ document.getElementById('today').innerHTML=`<h2>Today at a glance</h2>
+ <div class="stats"><div class="stat"><div class="v">${open}</div><div class="l">open tasks</div></div><div class="stat"><div class="v">${inRev.length}</div><div class="l">waiting on a human check</div></div><div class="stat"><div class="v">${S.recipes.length}</div><div class="l">workflow recipes</div></div><div class="stat"><div class="v">${done}/${S.qaItems.length}</div><div class="l">QA/QC items checked</div></div></div>
+ <div class="flow" aria-label="Workflow"><span>Distribute</span><span>Guardrail</span><span>Draft</span><span>Loop</span><span>QA/QC</span><span class="h">Human verifies</span><span>Ship</span></div>
+ <h3 style="margin-top:22px">Needs you now</h3>${inRev.map(c=>`<div class="card"><p><b>${esc(c.t)}</b></p><p class="chk">Check: ${esc(c.c||'Name a human check')}</p></div>`).join('')||'<p class="empty">Nothing is waiting on review.</p>'}
+ <p class="note">New here? Open <a href="#settings">Settings</a> to name your team and choose the sample program or a blank start.</p>`;}
+
+function renderBoard(){document.getElementById('board').innerHTML=COLS.map((name,i)=>`<div class="col ${i===2?'hum':''}"><h3>${name}<span>${S.cards.filter(c=>c.s===i).length}</span></h3>${S.cards.map((c,k)=>c.s!==i?'':`<div class="card"><p><b>${esc(c.t)}</b></p><p class="meta">${esc(c.o||'Unassigned')}</p><p class="chk">Check: ${esc(c.c||'Name a human check')}</p><div class="row">${i>0?`<button data-mv="${k}" data-d="-1" aria-label="Move back">←</button>`:''}${i<3?`<button data-mv="${k}" data-d="1" aria-label="Move forward">→</button>`:''}<button class="x" data-del="cards" data-i="${k}">Remove</button></div></div>`).join('')}</div>`).join('');}
+
+function renderPortfolio(){document.getElementById('pf').innerHTML=S.portfolio.map((r,i)=>`<tr><td>${esc(r.gap)}</td><td><b>${esc(r.q)}</b></td><td>${esc(r.fund)}</td><td>${esc(r.collab)}</td><td class="chk">${esc(r.human)}</td><td><button class="x" data-del="portfolio" data-i="${i}">Remove</button></td></tr>`).join('')||'<tr><td colspan="6" class="empty">No gaps yet. Add one below.</td></tr>';}
+
+function renderRecipes(){document.getElementById('recipes').innerHTML=S.recipes.map((r,i)=>`<div class="card"><h3>${esc(r.n)}</h3><p class="meta">Data tier: ${esc(r.tier)}</p><pre>${esc(r.p)}</pre><p class="chk">Human check: ${esc(r.h||'Name a human check')}</p><div class="row"><button data-copyi="${i}">Copy prompt</button><button class="x" data-del="recipes" data-i="${i}">Remove</button></div></div>`).join('')||'<p class="empty">No recipes yet. Add one above.</p>';}
+
+function renderFunding(){document.getElementById('fund').innerHTML=S.funding.map((f,i)=>{const u=safeUrl(f.u),st=ST[f.st]||ST.watch;return `<tr><td>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(f.p)}</a>`:esc(f.p)}</td><td>${esc(f.f)}</td><td>${esc(f.a)}</td><td><span class="pill ${st[0]}">${st[1]}</span></td><td>${esc(f.s)}</td><td><button class="x" data-del="funding" data-i="${i}">Remove</button></td></tr>`}).join('')||'<tr><td colspan="6" class="empty">No programs yet. Add one below.</td></tr>';}
+
+function renderAgents(){document.getElementById('agentGrid').innerHTML=S.agents.map((a,i)=>`<div class="card"><h3>${esc(a.n)}</h3><p>${esc(a.j)}</p><dl><dt>Data</dt><dd>${esc(a.d)}</dd><dt>Never</dt><dd>${esc(a.x)}</dd><dt>Loop</dt><dd>${esc(a.l)}</dd><dt>Verifier</dt><dd class="chk">${esc(a.v)}</dd></dl><div class="row"><button class="x" data-del="agents" data-i="${i}">Remove</button></div></div>`).join('')||'<p class="empty">No agents yet. Add one above.</p>';}
+
+document.getElementById('officeGrid').innerHTML=OFFICE.map(o=>`<div class="card"><h3>${esc(o.n)}</h3><p class="meta">Claude drafts</p><ul style="margin:6px 0 0;padding-left:18px;font-size:15px">${o.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="chk" style="margin-top:10px">${esc(o.k)}</p></div>`).join('');
+
+function renderQA(){S.qa.length=S.qaItems.length;
+ document.getElementById('qa').innerHTML=S.qaItems.map((q,i)=>`<label><input type="checkbox" data-q="${i}" ${S.qa[i]?'checked':''}><span style="flex:1">${esc(q)}</span><button type="button" class="x" data-del="qaItems" data-i="${i}">Remove</button></label>`).join('');
+ const left=S.qaItems.filter((_,i)=>!S.qa[i]).length,g=document.getElementById('gate');
+ g.className='gate '+(left===0&&S.qaItems.length?'yes':'no');
+ g.textContent=!S.qaItems.length?'Add at least one check.':left===0?'Ready to ship: a human verified every item.':`Not ready: ${left} check${left===1?'':'s'} left.`;}
+
+function renderAll(){document.getElementById('teamName').textContent=S.team||'Research';document.getElementById('teamInput').value=S.team||'';renderToday();renderBoard();renderPortfolio();renderRecipes();renderFunding();renderAgents();renderQA();}
+const commit=()=>{save();renderAll();};
+
+document.querySelectorAll('form.add').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const list=f.dataset.list,d=Object.fromEntries(new FormData(f).entries());
+ for(const k in d)d[k]=String(d[k]).trim();
+ if(list==='cards')S.cards.push({t:d.t,o:d.o,c:d.c,s:0});
+ else if(list==='qaItems'){S.qaItems.push(d.t);S.qa.push(false);}
+ else S[list].push(d);
+ f.reset();commit();toast('Added');}));
+
+document.body.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.mv){const c=S.cards[+b.dataset.mv],n=c.s+(+b.dataset.d);if(n===3&&c.s!==2){toast('Done only from Human review');return}c.s=Math.max(0,Math.min(3,n));commit();if(c.s===2)toast('Sent to human review');return}
+ if(b.dataset.del){const l=b.dataset.del,i=+b.dataset.i;S[l].splice(i,1);if(l==='qaItems')S.qa.splice(i,1);commit();toast('Removed');return}
+ const text=b.dataset.copy??(b.dataset.copyi!==undefined?S.recipes[+b.dataset.copyi].p:null);
+ if(text!=null){try{await navigator.clipboard.writeText(text);toast('Prompt copied')}catch(err){toast('Select the text to copy')}}});
+
+document.getElementById('qa').addEventListener('change',e=>{const i=e.target.dataset.q;if(i===undefined)return;S.qa[+i]=e.target.checked;commit();});
+document.getElementById('qaReset').addEventListener('click',()=>{S.qa=S.qaItems.map(()=>false);commit();});
+document.getElementById('teamSave').addEventListener('click',()=>{S.team=document.getElementById('teamInput').value.trim()||'Research';commit();toast('Saved');});
+document.getElementById('loadSample').addEventListener('click',()=>{const t=S.team;S=clone(SAMPLE);S.team=t;commit();toast('Sample program loaded');});
+document.getElementById('startBlank').addEventListener('click',()=>{const t=S.team;S=clone(BLANK);S.team=t;commit();toast('Blank deck ready');});
+document.getElementById('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='research-command-deck-backup.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('Backup downloaded');});
+document.getElementById('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(S));toast('Copied')}catch(err){toast('Copy not allowed here')}});
+document.getElementById('importFile').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d||!Array.isArray(d.cards))throw 0;for(const k of Object.keys(BLANK))if(d[k]===undefined)d[k]=clone(BLANK[k]);S=d;commit();toast('Backup imported')}catch(err){toast('That file is not a Command Deck backup')}e.target.value=''};r.readAsText(file);});
+
+window.addEventListener('hashchange',renderTabs);
+renderTabs();renderAll();
+}
+</script>
+</body></html>
