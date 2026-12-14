@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked": "2026-12-07T13:48:06.961Z",
+  "checked": "2026-12-14T14:20:05.511Z",
   "queries": [
     {
       "topic": "wildfire",
@@ -25,7 +25,7 @@
     {
       "topic": "climate",
       "submitted": "climate",
-      "total": 37
+      "total": 36
     },
     {
       "topic": "cryosphere",
@@ -35,7 +35,7 @@
     {
       "topic": "oceanography",
       "submitted": "oceanography",
-      "total": 7
+      "total": 8
     },
     {
       "topic": "sea ice",
@@ -65,7 +65,7 @@
     {
       "topic": "groundwater",
       "submitted": "groundwater",
-      "total": 17
+      "total": 18
     },
     {
       "topic": "coastal flooding",
@@ -85,12 +85,12 @@
     {
       "topic": "environmental justice",
       "submitted": "\"environmental justice\"",
-      "total": 9
+      "total": 8
     },
     {
       "topic": "remote sensing",
       "submitted": "\"remote sensing\"",
-      "total": 18
+      "total": 16
     },
     {
       "topic": "urban heat",
@@ -105,12 +105,12 @@
     {
       "topic": "aerosols",
       "submitted": "aerosols",
-      "total": 8
+      "total": 9
     },
     {
       "topic": "precipitation",
       "submitted": "precipitation",
-      "total": 8
+      "total": 7
     }
   ],
   "sponsors": [
@@ -448,24 +448,6 @@
       ]
     },
     {
-      "id": "364235",
-      "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-      "sponsor": "Geological Survey",
-      "sector": "public",
-      "bucket": "posted",
-      "status": "Posted · check eligibility and preliminary steps",
-      "due": "2026-12-07",
-      "terms": "G27AS00057",
-      "url": "https://www.grants.gov/search-results-detail/364235",
-      "kind": "Federal notice",
-      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
-      "queries": [
-        "wildfire",
-        "hydrology",
-        "climate"
-      ]
-    },
-    {
       "id": "364288",
       "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
       "sponsor": "Geological Survey",
@@ -479,40 +461,6 @@
       "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
       "queries": [
         "wildfire"
-      ]
-    },
-    {
-      "id": "364238",
-      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-      "sponsor": "Geological Survey",
-      "sector": "public",
-      "bucket": "posted",
-      "status": "Posted · check eligibility and preliminary steps",
-      "due": "2026-12-07",
-      "terms": "G27AS00060",
-      "url": "https://www.grants.gov/search-results-detail/364238",
-      "kind": "Federal notice",
-      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
-      "queries": [
-        "remote sensing"
-      ]
-    },
-    {
-      "id": "364228",
-      "title": "Cooperative Agreement for affiliated Partner with Great Basin Cooperative Ecosystem Studies Unit",
-      "sponsor": "Geological Survey",
-      "sector": "public",
-      "bucket": "posted",
-      "status": "Posted · check eligibility and preliminary steps",
-      "due": "2026-12-07",
-      "terms": "G27AS00054",
-      "url": "https://www.grants.gov/search-results-detail/364228",
-      "kind": "Federal notice",
-      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
-      "queries": [
-        "hydrology",
-        "remote sensing",
-        "precipitation"
       ]
     },
     {
@@ -953,19 +901,19 @@
       ]
     },
     {
-      "id": "363880",
-      "title": "Landmarks of History and Culture and Summer Institutes",
-      "sponsor": "National Endowment for the Humanities",
+      "id": "360546",
+      "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+      "sponsor": "National Institutes of Health",
       "sector": "public",
       "bucket": "posted",
       "status": "Posted · check eligibility and preliminary steps",
-      "due": "2026-12-09",
-      "terms": "20261209-EDK-EDU",
-      "url": "https://www.grants.gov/search-results-detail/363880",
+      "due": "2028-02-11",
+      "terms": "RFA-OD-27-007",
+      "url": "https://www.grants.gov/search-results-detail/360546",
       "kind": "Federal notice",
       "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
       "queries": [
-        "environmental justice"
+        "aerosols"
       ]
     },
     {
@@ -1145,6 +1093,23 @@
       "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
       "queries": [
         "environmental justice"
+      ]
+    },
+    {
+      "id": "364383",
+      "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
+      "sponsor": "DOC NOAA - ERA Production",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-12",
+      "terms": "NOAA-NOS-OCM-2027-35150",
+      "url": "https://www.grants.gov/search-results-detail/364383",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "wildfire",
+        "hydrology"
       ]
     },
     {
@@ -1803,6 +1768,24 @@
       "due": "2026-12-30",
       "terms": "G27AS00170",
       "url": "https://www.grants.gov/search-results-detail/364278",
+      "kind": "Federal notice",
+      "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
+      "queries": [
+        "hydrology",
+        "oceanography",
+        "groundwater"
+      ]
+    },
+    {
+      "id": "364380",
+      "title": "WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL COMPETITIVE GRANTS (PER &ndash; AND POLYFLUOROALKYL SUBSTANCES (PFAS))",
+      "sponsor": "Geological Survey",
+      "sector": "public",
+      "bucket": "posted",
+      "status": "Posted · check eligibility and preliminary steps",
+      "due": "2027-02-03",
+      "terms": "G27AS00172",
+      "url": "https://www.grants.gov/search-results-detail/364380",
       "kind": "Federal notice",
       "detail": "Read the full notice for scope, eligibility, amendments and required preliminary steps.",
       "queries": [
